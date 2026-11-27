@@ -1,29 +1,11 @@
-Inventory app
-==================================
+# Inventory: lectura y actualización con Room
 
-Solution code for Android Basics with Compose.
+Práctica basada en el codelab [Cómo leer y actualizar datos con Room](https://developer.android.com/codelabs/basic-android-kotlin-compose-update-data-room?hl=es-419). Permite agregar productos, consultar el inventario, registrar una venta, editar los datos y eliminar productos con confirmación. Los cambios se guardan localmente con Room y se reflejan en la pantalla mediante Flow y ViewModel.
 
-Introduction
-------------
+## Ejecutar el proyecto
 
-This app is an Inventory tracking app. Demos how to add, update, sell, and delete items from the local database.
-This app demonstrated the use of Android Jetpack component [Room](https://developer.android.com/training/data-storage/room) database.
-The app also leverages [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel),
-[Flow](https://developer.android.com/kotlin/flow),
-and [Navigation](https://developer.android.com/topic/libraries/architecture/navigation/).
+Abre el proyecto en Android Studio, sincroniza Gradle y ejecuta la aplicación en un dispositivo o emulador Android. Las pruebas instrumentadas del DAO comprueban la inserción, consulta, actualización y eliminación de productos; se ejecutan con `connectedDebugAndroidTest` en un dispositivo conectado.
 
-Pre-requisites
---------------
+## Origen
 
-You need to know:
-- How to create and use composables.
-- How to navigate between composables, and pass data between them.
-- How to use architecture components including ViewModel, Flow, StateFlow and StateUi.
-- How to use coroutines for long-running tasks.
-- SQLite database and the SQLite query language
-
-
-Getting Started
----------------
-
-1. Download and run the app.
+El proyecto utiliza el código de solución de [Android Developers](https://github.com/google-developer-training/basic-android-kotlin-compose-training-inventory-app), distribuido bajo la licencia Apache 2.0. Se conservan sus avisos de autoría y licencia.
